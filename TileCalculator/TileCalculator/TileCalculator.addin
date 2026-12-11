@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>TileCalculator</Name>
+    <Assembly>TileCalculator\TileCalculator.dll</Assembly>
+    <FullClassName>TileCalculator.App</FullClassName>
+    <AddInId>f442b0f3-cb3b-47c1-b326-ddce0c7f02a9</AddInId>
+    <VendorId>TILECALC</VendorId>
+  </AddIn>
+</RevitAddIns>
