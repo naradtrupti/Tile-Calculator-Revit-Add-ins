@@ -2,8 +2,7 @@
 
 C# Revit add-in for room areas, tile quantities, cost and Excel export. No pyRevit needed.
 
-**[Download installer](https://github.com/USERNAME/TileCalculator/releases/latest/download/TileCalculatorSetup.exe)**
-
+- Download Installer given in releases
 - Works with Revit 2026 and 2027
 - Close Revit, run the installer, then open Add-Ins > Tile Tools
 - The installer is unsigned, so Windows may show a warning
