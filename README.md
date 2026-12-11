@@ -1,0 +1,16 @@
+# Tile Calculator for Revit
+
+Calculates room areas, tile quantities and cost, with Excel export.
+
+**[Download installer](https://github.com/USERNAME/TileCalculator/releases/latest/download/TileCalculatorSetup.exe)**
+
+- Works with Revit 2026 and 2027
+- Close Revit, run the installer, then open Add-Ins > Tile Tools
+- The installer is unsigned, so Windows may show a warning
+- Excel export needs Microsoft Excel
+
+## Help
+Select rooms, then enter tile size, wastage and cost per tile.
+
+## Privacy
+This plugin does not collect or send any data. It saves only the last used Excel file path on your computer.
