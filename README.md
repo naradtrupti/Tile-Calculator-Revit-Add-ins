@@ -1,6 +1,6 @@
-# Tile Calculator for Revit
+# Tile Calculator: Standalone Revit Add-in (C#)
 
-Calculates room areas, tile quantities and cost, with Excel export.
+C# Revit add-in for room areas, tile quantities, cost and Excel export. No pyRevit needed.
 
 **[Download installer](https://github.com/USERNAME/TileCalculator/releases/latest/download/TileCalculatorSetup.exe)**
 
