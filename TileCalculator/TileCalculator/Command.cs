@@ -43,6 +43,19 @@ namespace TileCalculator
         }
 
         public Result Execute(ExternalCommandData data, ref string message, ElementSet elements)
+{
+    try
+    {
+        return Run(data, ref message, elements);
+    }
+    catch (Exception e)
+    {
+        TaskDialog.Show("Tile Calculator", "Something went wrong:\n" + e.Message);
+        return Result.Failed;
+    }
+}
+
+Result Run(ExternalCommandData data, ref string message, ElementSet elements)
         {
             if (data.Application.ActiveUIDocument == null) return Fail("Open a project first.");
             Document doc = data.Application.ActiveUIDocument.Document;
