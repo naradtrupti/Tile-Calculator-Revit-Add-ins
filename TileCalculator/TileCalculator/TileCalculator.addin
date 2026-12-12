@@ -4,7 +4,8 @@
     <Name>TileCalculator</Name>
     <Assembly>TileCalculator\TileCalculator.dll</Assembly>
     <FullClassName>TileCalculator.App</FullClassName>
-    <AddInId>f442b0f3-cb3b-47c1-b326-ddce0c7f02a9</AddInId>
-    <VendorId>TILECALC</VendorId>
+  <AddInId>54cd760c-ab4c-4cf1-9420-356c7c2e003a</AddInId>
+    <VendorId>AAATS</VendorId>
+    <VendorDescription>Trupti Narad, truptinarad06@gmail.com</VendorDescription>
   </AddIn>
 </RevitAddIns>
